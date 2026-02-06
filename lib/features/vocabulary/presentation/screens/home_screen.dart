@@ -252,13 +252,14 @@ class _HomeScreenState extends State<HomeScreen> {
       child: Center(
         child: Row(
           mainAxisAlignment: MainAxisAlignment.center,
+          mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.end,
           children: [
             // 弧形椭圆背景 - 半透明效果（只包含三个导航图标）
             Container(
               height: 60,
-              padding: const EdgeInsets.symmetric(horizontal: 20),
-              margin: const EdgeInsets.only(right: 10),
+              padding: const EdgeInsets.symmetric(horizontal: 16),
+              margin: const EdgeInsets.only(right: 8),
               decoration: BoxDecoration(
                 borderRadius: BorderRadius.circular(30),
                 color: Colors.white.withOpacity(0.9),
@@ -283,7 +284,7 @@ class _HomeScreenState extends State<HomeScreen> {
                       });
                     },
                     child: Container(
-                    width: 80,
+                    width: 60,
                     height: 40,
                     alignment: Alignment.center,
                     child: Image.asset(
@@ -303,7 +304,7 @@ class _HomeScreenState extends State<HomeScreen> {
                       });
                     },
                     child: Container(
-                    width: 80,
+                    width: 60,
                     height: 40,
                     alignment: Alignment.center,
                     child: Image.asset(
@@ -323,7 +324,7 @@ class _HomeScreenState extends State<HomeScreen> {
                       });
                     },
                     child: Container(
-                    width: 80,
+                    width: 60,
                     height: 40,
                     alignment: Alignment.center,
                     child: Image.asset(
@@ -341,8 +342,8 @@ class _HomeScreenState extends State<HomeScreen> {
             // 右侧加号按钮
             Container(
               margin: const EdgeInsets.only(left: 10),
-              width: 60,
-              height: 60,
+              width: 58,
+              height: 58,
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
                 color: Colors.black,

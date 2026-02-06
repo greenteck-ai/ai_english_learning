@@ -45,5 +45,7 @@
 	<true/>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>需要使用相机来扫描试卷或文章，以便进行AI文本分析和词汇提取</string>
 </dict>
 </plist>

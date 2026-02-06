@@ -4,6 +4,8 @@
 class AppRoutes {
   static const String home = '/';
   static const String camera = '/camera';
+  static const String imagePreview = '/image_preview';
+  static const String analyzeResult = '/analyze_result';
   static const String analyze = '/analyze';
   static const String wordlist = '/wordlist';
   static const String settings = '/settings';
